@@ -1,0 +1,15 @@
+{
+  "name": "koyoi-mart",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "art": "node build.mjs --art",
+    "offline": "node build.mjs --offline"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "three": "0.180.0",
+    "playwright": "1.61.1"
+  }
+}
